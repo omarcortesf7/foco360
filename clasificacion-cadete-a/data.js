@@ -7,61 +7,61 @@ window.CLASIFICACION = [
   "partidos": 4,
   "duelos": 2,
   "total": 16,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 2,
   "jugador": "Adria",
-  "dobles": 6,
+  "dobles": 7,
   "partidos": 6,
   "duelos": 2,
-  "total": 14,
-  "hasta": "2026-11-26"
+  "total": 15,
+  "hasta": "2026-11-27"
  },
  {
   "pos": 3,
   "jugador": "Leo",
-  "dobles": 5,
+  "dobles": 6,
   "partidos": 7,
   "duelos": 2,
-  "total": 14,
-  "hasta": "2026-11-26"
+  "total": 15,
+  "hasta": "2026-11-27"
  },
  {
   "pos": 4,
+  "jugador": "Manu",
+  "dobles": 4,
+  "partidos": 7,
+  "duelos": 3,
+  "total": 14,
+  "hasta": "2026-11-27"
+ },
+ {
+  "pos": 5,
   "jugador": "Moha",
   "dobles": 7,
   "partidos": 2,
   "duelos": 4,
   "total": 13,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
-  "pos": 5,
+  "pos": 6,
   "jugador": "Abel",
   "dobles": 4,
   "partidos": 5,
   "duelos": 4,
   "total": 13,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
-  "pos": 6,
+  "pos": 7,
   "jugador": "Nestor",
   "dobles": 4,
   "partidos": 6,
   "duelos": 3,
   "total": 13,
-  "hasta": "2026-11-26"
- },
- {
-  "pos": 7,
-  "jugador": "Manu",
-  "dobles": 3,
-  "partidos": 7,
-  "duelos": 3,
-  "total": 13,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 8,
@@ -70,7 +70,7 @@ window.CLASIFICACION = [
   "partidos": 4,
   "duelos": 2,
   "total": 12,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 9,
@@ -79,7 +79,7 @@ window.CLASIFICACION = [
   "partidos": 3,
   "duelos": 3,
   "total": 12,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 10,
@@ -88,7 +88,7 @@ window.CLASIFICACION = [
   "partidos": 5,
   "duelos": 2,
   "total": 12,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 11,
@@ -97,7 +97,7 @@ window.CLASIFICACION = [
   "partidos": 3,
   "duelos": 4,
   "total": 11,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 12,
@@ -106,34 +106,34 @@ window.CLASIFICACION = [
   "partidos": 5,
   "duelos": 1,
   "total": 9,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 13,
   "jugador": "David",
-  "dobles": 3,
+  "dobles": 4,
   "partidos": 3,
   "duelos": 1,
-  "total": 7,
-  "hasta": "2026-11-26"
+  "total": 8,
+  "hasta": "2026-11-27"
  },
  {
   "pos": 14,
+  "jugador": "Pau",
+  "dobles": 2,
+  "partidos": 3,
+  "duelos": 3,
+  "total": 8,
+  "hasta": "2026-11-27"
+ },
+ {
+  "pos": 15,
   "jugador": "Oscar",
   "dobles": 1,
   "partidos": 3,
   "duelos": 3,
   "total": 7,
-  "hasta": "2026-11-26"
- },
- {
-  "pos": 15,
-  "jugador": "Pau",
-  "dobles": 1,
-  "partidos": 3,
-  "duelos": 3,
-  "total": 7,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 16,
@@ -142,7 +142,7 @@ window.CLASIFICACION = [
   "partidos": 2,
   "duelos": 1,
   "total": 6,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 17,
@@ -151,7 +151,7 @@ window.CLASIFICACION = [
   "partidos": 2,
   "duelos": 2,
   "total": 6,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 18,
@@ -160,7 +160,7 @@ window.CLASIFICACION = [
   "partidos": 2,
   "duelos": 0,
   "total": 3,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  },
  {
   "pos": 19,
@@ -169,6 +169,6 @@ window.CLASIFICACION = [
   "partidos": 0,
   "duelos": 0,
   "total": 0,
-  "hasta": "2026-11-26"
+  "hasta": "2026-11-27"
  }
 ];
